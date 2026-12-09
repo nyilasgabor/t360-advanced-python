@@ -41,3 +41,17 @@ print("---------------------")
 
 for productName in productNames:
     print(productName)
+
+productNames.append("Chamomile Tea")
+productNames.append("Earl Grey Tea")
+
+print("---------------------")
+
+for productName in productNames[0:-1:2]:
+    print(productName)
+
+print("---------------------")
+
+if "Chamomile Tea" in productNames:
+    print("Chamomile Tea is in the list")
+
