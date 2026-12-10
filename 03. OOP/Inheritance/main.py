@@ -9,3 +9,10 @@ virtual_product.apply_discount(5)
 
 print(f"Product: {product.name}, Price after discount: ${product.price}")
 print(f"Virtual Product: {virtual_product.name}, Price after discount: ${virtual_product.price}")
+
+all_products = [product, virtual_product]
+for actual_product in all_products:
+    actual_product.apply_discount(2)
+
+print(f"Product: {product.name}, Price after discount: ${product.price}")
+print(f"Virtual Product: {virtual_product.name}, Price after discount: ${virtual_product.price}")
