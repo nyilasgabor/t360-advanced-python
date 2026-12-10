@@ -6,3 +6,6 @@ class Product(BaseProduct):
         self.quantity = quantity
         self.location = location
 
+    def get_details(self):
+        return super().get_details() + f", Quantity: {self.quantity}, Location: {self.location}"
+
