@@ -9,7 +9,7 @@ class Creature:
         return self.food_level < self.food_limit
     
     def feed(self, amount):
-        self.food_level += amount
+        self.food_level += amount * self.absorbtion_percentage / 100
 
     def needs_food(self):
         if self.hungry():
